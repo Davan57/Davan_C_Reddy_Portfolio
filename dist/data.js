@@ -12,8 +12,8 @@ const projects=[
 {title:"DigInSync",repository:"https://github.com/Davan57/DigInSync",subtitle:"Infrastructure coordination workspace",category:"AI / ML · Full-stack",filters:["ai","fullstack"],visual:"map",accent:"#6c8ebf",desc:"A shared planning workspace for coordinating road and utility works in Bengaluru to prevent repeated excavation and spatial conflict.",tags:["Python","FastAPI","React","PostGIS","Gemini","Docker"],details:["Developed a prototype for coordinating road and utility projects, featuring project entry, conflict detection, and workplan generation.","Integrated optional Gemini-assisted extraction to parse project text into structured metadata.","Built PostGIS-backed spatial conflict analysis and schedule comparison tools for infrastructure coordinators."],challenge:"Uncoordinated utility works lead to repeated road excavation, duplicated restoration effort, and major community disruption.",architecture:["Project Ingest","Gemini Extraction","PostGIS Conflict Analysis","Workplan Generator"],outcome:"Shared planning workspace prototype for urban infrastructure coordination."}
 
 ];
-const flagshipProjects=[10,8,9];
-const archiveProjects=[0,1,3,4,5,6,2,7];
+const flagshipProjects=[10,1,8,9];
+const archiveProjects=[0,3,4,5,6,2,7];
 const projectOrder=[...flagshipProjects,...archiveProjects];
 const experiences=[
 {company:"Baker Tilly",mark:"BT",color:"#53d4d3",dates:"Aug 31, 2026 – Present",role:"Junior AI Engineer · Applied AI",shortRole:"Junior AI Engineer",current:true,summary:"Joined the Applied AI team as a Junior AI Engineer after completing a one-year Innovation internship at Baker Tilly.",items:[],tags:["Applied AI","Agentic AI","GraphRAG","MCP","Databricks","Azure"]},
